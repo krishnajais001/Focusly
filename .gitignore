@@ -1,1 +1,20 @@
-server/.gitignore
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+client/dist-ssr/
+
+# Environment variables
+.env
+.env.*
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
